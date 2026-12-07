@@ -412,7 +412,7 @@ YepFast 椰皮加速机场是一家提供 Shadowsocks 加速协议的翻墙机�
 - 公网中转
 - Hysteria2（UDP）
 
-月兔VPN（Tsuki）为公网中转，协议 Hysteria2（UDP），12元/30天起，100G/30天。兼容四端第三方客户端（iOS Shadowrocket/Hiddify、Android Clash Meta、Win/Mac Clash Verge）。
+月兔VPN（Tsuki）为公网中转，协议 Hysteria2（UDP），12元/30天起，100G/30天。兼容四端第三方客户端（iOS Shadowrocket/Hiddify、Android Clash Meta、Win/Mac Clash Verge）。另有独立专线流量包 Luna：20/50/100 GiB，¥19/45/89，365 天有效、不按月清零；客户端显示为 tsuki-Luna，不影响现有套餐。
 
 [月兔VPN官网](https://buddahs-temptation.win/tsuki)
 
